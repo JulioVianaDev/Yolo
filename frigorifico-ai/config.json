@@ -1,0 +1,36 @@
+{
+  "camera": {
+    "source": "rtsp://usuario:senha@192.168.1.10:554/cam/realmonitor?channel=1&subtype=0"
+  },
+  "cooldownSeconds": 2.0,
+  "dwellSecondsDefault": 5.0,
+  "handConfThreshold": 0.3,
+
+  "workstations": [
+    {
+      "id": "ws-1",
+      "employeeName": "Joao",
+      "dwellSeconds": 5.0,
+      "polygon": [[100, 200], [300, 200], [300, 500], [100, 500]]
+    },
+    {
+      "id": "ws-2",
+      "employeeName": "Maria",
+      "dwellSeconds": 5.0,
+      "polygon": [[350, 200], [550, 200], [550, 500], [350, 500]]
+    }
+  ],
+
+  "bays": [
+    {
+      "id": "bay-a",
+      "name": "Baia A",
+      "polygon": [[600, 250], [750, 250], [750, 450], [600, 450]]
+    },
+    {
+      "id": "bay-b",
+      "name": "Baia B",
+      "polygon": [[780, 250], [930, 250], [930, 450], [780, 450]]
+    }
+  ]
+}
